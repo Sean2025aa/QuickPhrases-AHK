@@ -1,0 +1,21 @@
+# 私人词库、导入内容、配置和备份
+data/
+*.tsv
+*.bak
+*.new
+*.lnk
+.env
+.env.*
+*.log
+*.tmp
+
+# 本地解释器、测试输出和发行包
+*.exe
+*.zip
+/dist/
+/tests/tmp/
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
